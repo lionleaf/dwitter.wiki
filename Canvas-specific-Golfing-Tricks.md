@@ -13,15 +13,19 @@ Set canvas width to 300: `c.width=-1`
 
 You can get hsl using a template string, and you can omit the final ')' because browsers are lenient when parsing it:
 
-    x.fillStyle=`hsl(${X},80%,${i}%`
+```js
+x.fillStyle=`hsl(${X},80%,${i}%`
+```
 
 
 ## Text instead of rects?
 
 It is shorter to draw text than to fill a rectangle (if your `w` and `h` are more than 1 char each).  So instead of little dots, you could consider little unicodes.
 
-    x.fillRect(x,y,w,h);
-    x.fillText('O',x,y);
+```js
+x.fillRect(x,y,w,h);
+x.fillText('O',x,y);
+```
 
 ## Other
 
@@ -34,17 +38,21 @@ Are you put off using `x.transform()` because it doesn't reset.  Try `x.setTrans
 
 ## Setting font size
 
-    // Long ways:
-    x.font='99px sans'
-    x.font='99px sa'
+```js
+// Long ways:
+x.font='99px sans'
+x.font='99px sa'
 
-    // Short way
-    x.font='9em"'
-    x.font="9em'"
+// Short way
+x.font='9em"'
+x.font="9em'"
+```
 
 Note that on Mac OS X, 256em seems to be the maximum.  After that, text and emoji just disappear!
 
 
 ## Canvas effects
 
-    x.shadowBlur=20;x.shadowColor="#000"
+```js
+x.shadowBlur=20;x.shadowColor="#000"
+```
