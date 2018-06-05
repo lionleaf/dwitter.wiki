@@ -2,7 +2,7 @@
 
 A reverse for loop is shorter than a forwards for loop:
 
-    for(i=0;i<10;i++)...
+    for(i=0;i<10;i++)...   // before
     for(i=10;i--;)...
 
 A for loop can use a `,` instead of `{}` to do multiple things inside the body:
@@ -12,11 +12,12 @@ A for loop can use a `,` instead of `{}` to do multiple things inside the body:
 
 You can save a further char by moving the last thing (or more) inside the for:
 
+    for(i=10;i--;)thing1(),thing2()   // before
     for(i=10;i--;thing2())thing1()
 
 Note that this trick works inside `if`s too, but it does not work in the "body" of an arrow function, because that is an expression, not a statement.
 
-Do you need to loop from 0 to 3 or less?  You can use `for ... in`
+Do you need to loop from 0 to 2 or less?  You can use `for ... in`
 
     for(i=0;i<3;i++)...
     // becomes
