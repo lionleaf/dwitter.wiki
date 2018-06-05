@@ -33,6 +33,8 @@ for(i in '012')...
 for(i=3;i--;)...
 ```
 
+This technique is especially useful if you want to loop some emojis: `for(p in '🦡🍄🐍')`
+
 Instead of two nested loops, you can often use one loop, and get the original numbers using floored division and modulus:
 
 ```js
