@@ -24,7 +24,7 @@ Glitching using gettting a base-64-encoded string using toDataURL, manipulating 
 
 rgba or hsla for transparency
 
-Using < 1 pixel for transparency, e.g. draw a rectangle that is 0.5 x 0.5 to make it look like 25% transparency.  Example: https://www.dwitter.net/d/3632
+Using &lt; 1 pixel for transparency, e.g. draw a rectangle that is 0.5 x 0.5 to make it look like 25% transparency.  Example: https://www.dwitter.net/d/3632
 
 
 ## Using alpha when clearing the screen, to leave a trail behind
