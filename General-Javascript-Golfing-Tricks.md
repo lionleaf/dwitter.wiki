@@ -10,12 +10,12 @@ A for loop can use a `,` instead of `{}` to do multiple things inside the body:
     for(i=10;i--;){thing1();thing2()}   // before
     for(i=10;i--;)thing1(),thing2()
 
+That trick works inside `if`s too, but it does not work in the "body" of an arrow function, because that is an expression, not a statement.
+
 You can save a further char by moving the last thing (or more) inside the for:
 
     for(i=10;i--;)thing1(),thing2()   // before
     for(i=10;i--;thing2())thing1()
-
-Note that this trick works inside `if`s too, but it does not work in the "body" of an arrow function, because that is an expression, not a statement.
 
 Do you need to loop from 0 to 2 or less?  You can use `for ... in`
 
