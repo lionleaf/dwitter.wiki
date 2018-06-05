@@ -33,6 +33,23 @@ for(i in '012')...
 for(i=3;i--;)...
 ```
 
+Instead of two nested loops, you can often use one loop, and get the original numbers using floored division and modulus:
+
+```js
+// Before
+for(i=128;i--;)for(j=32;j--)draw(i,j)
+// After
+for(k=4096;i--;)draw(k/32|0,k%32)
+```
+
+And if the inner loop happens to be a power of two (such as `32 === 2**5`), then you can get the flooring for free by using a bitshift for division:
+
+```js
+// After
+for(k=4096;i--;)draw(k>>5,k&31)
+```
+
+
 ## Dictionaries (hashtables)
 
 You can use just about any existing Javascript object as a dictionary if you need to, to avoid initialising your own.
