@@ -28,12 +28,16 @@ Do you need to loop from 0 to 2 or less?  You can use `for ... in`
 ```js
 for(i=0;i<3;i++)...
 // becomes
-for(i in '012')...
+for(i in 'omg')...
 // but looping backwards is still shorter (if you can)
 for(i=3;i--;)...
 ```
 
-This technique is especially useful if you want to loop some emojis: `for(p in '🦡🍄🐍')`
+If you want to loop the values of a string:
+
+```js
+for(p of '🦡🍄🐍')console.log(p)
+```
 
 Instead of two nested loops, you can often use one loop, and get the original numbers using floored division and modulus:
 
