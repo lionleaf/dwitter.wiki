@@ -11,3 +11,9 @@ Welcome to the dwitter wiki!  This is a place to gather structured information a
 [[Rendering Techniques]]
 
 [[Interesting Browser APIs]]
+
+### Other resources
+
+- [Jed's Byte Saving Techniques](https://github.com/jed/140bytes/wiki/Byte-saving-techniques)
+- [Tips for golfing in Javascript](https://codegolf.stackexchange.com/questions/2682/tips-for-golfing-in-javascript) on PPCE
+- [Tips for Golfing in ECMAScript 6 and above](https://codegolf.stackexchange.com/questions/37624/tips-for-golfing-in-ecmascript-6-and-above) on PPCE
