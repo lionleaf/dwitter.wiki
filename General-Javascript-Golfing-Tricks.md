@@ -67,6 +67,7 @@ onclick=e=>{e[9]=5,a=e}
 
 A dictionary can be used as a cheap array, but it won't give you `.length` or any Array methods.
 
+
 ## With
 
 > Four times `x.` can be shortened using `with(x)...`
@@ -85,12 +86,6 @@ Alternatively, or additionally, try using the `with` operator.
 
 ```js
 with(x)F(),F(),F(),F()
-```
-
-You can even use multiple contexts:
-
-```js
-with(Math,x)F(),F(),F(min(a,b))
 ```
 
 #### _Experiment_
