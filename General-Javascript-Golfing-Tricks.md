@@ -14,8 +14,6 @@ for(i=10;i--;){thing1();thing2()}   // before
 for(i=10;i--;)thing1(),thing2()
 ```
 
-That trick works inside `if`s too, but it does not work in the "body" of an arrow function, because that is an expression, not a statement.
-
 You can save a further char by moving the last thing (or more) inside the for:
 
 ```js
@@ -54,6 +52,23 @@ And if the inner loop happens to be a power of two (such as `32 === 2**5`), then
 // After
 for(k=4096;i--;)draw(k>>5,k&31)
 ```
+
+
+## Statement separators
+
+Usually in Javascript we use `;` to separate statements.  But when golfing, we can save space by using `,` or `|`
+
+```js
+if(x){thing1();thing2()}
+if(x)thing1(),thing2()
+
+// But commas won't work in arrow functions, so use | there
+
+f=(a,b)=>{thing1(a,b);thing2(b,a)}
+f=(a,b)=>thing1(a,b)|thing2(b,a)
+```
+
+The reason for the difference is that the body of an `if` is a statement, but the body of a lambda function is an expression.
 
 
 ## Dictionaries (hashtables)
