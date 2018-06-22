@@ -51,3 +51,4 @@ Using clearRect instead of fillRect to punch out white rectangles from a dark ba
 
 Plotting random dots with probability weightings, to create different shades in different parts of the image (stochastics?).  Example: https://www.dwitter.net/d/3632
 
+Instead of using a loop for an axis, use `t` to draw a scene in horizontal or vertical "scan lines" in time.
