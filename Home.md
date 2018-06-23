@@ -2,11 +2,11 @@ Welcome to the dwitter wiki!  This is a place to gather structured information a
 
 [[Contributing Guidelines]] (how to keep the wiki clean)
 
+[[Getting Started with Dwitter]]
+
 ## Golfing
 
 Reducing the size of your code.
-
-[[Getting Started with Dwitter]]
 
 [[General Javascript Golfing Tricks]]
 
