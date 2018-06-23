@@ -22,7 +22,7 @@ Reducing the size of your code.
 
 [[Interesting Browser APIs]]
 
-### Other resources
+## Other resources
 
 - [Jed's Byte Saving Techniques](https://github.com/jed/140bytes/wiki/Byte-saving-techniques)
 - [Tips for golfing in Javascript](https://codegolf.stackexchange.com/questions/2682/tips-for-golfing-in-javascript) on PPCE
