@@ -6,6 +6,8 @@ Welcome to the dwitter wiki!  This is a place to gather structured information a
 
 [[General Javascript Golfing Tricks]]
 
+[[Mathematical Javascript Tricks]]
+
 [[Canvas-specific Golfing Tricks]]
 
 [[Dwitter-specific Golfing Tricks]]
