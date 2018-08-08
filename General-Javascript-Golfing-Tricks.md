@@ -62,10 +62,11 @@ Usually in Javascript we use `;` to separate statements.  But when golfing, we c
 if(x){thing1();thing2()}
 if(x)thing1(),thing2()
 
-// But commas won't work in arrow functions, so use | there
+// But commas won't work in arrow functions, so use | or & there
 
 f=(a,b)=>{thing1(a,b);thing2(b,a)}
-f=(a,b)=>thing1(a,b)|thing2(b,a)
+f=(a,b)=>thing1(a,b)|thing2(b,a)     // These both evaluate thing2()
+f=(a,b)=>thing1(a,b)&thing2(b,a)     // regardless of the result of thing1()
 ```
 
 The reason for the difference is that the body of an `if` is a statement, but the body of a lambda function is an expression.
@@ -138,3 +139,16 @@ But that doesn't work so well with emojis, because emojis are two characters eac
 However, you can copy emojis into an array, and extract from that: `[...'🐸🌷☁️️'][k]`
 
 This only saves space if you are using 3 or more emojis.
+
+# Extreme Javascript Tricks
+
+If you need to call a function many times, you can override the `valueOf` of an object, and trigger the interpreter to call it without having to use any `()`s in your own code. ([demo](https://www.dwitter.net/d/8448), [slide](https://speakerdeck.com/atesgoral/killing-characters-while-making-art?slide=43))
+
+```js
+// Before
+r=Math.random;x.arc(r(),r(),r(),r(),r(),r())
+// After
+T.valueOf=Math.random;x.arc(T,T,T,T,T,T)
+```
+
+Explanation: When an object is used in an algebraic expression, before coercion its `valueOf` function is called by the interpreter.
