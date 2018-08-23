@@ -1,15 +1,15 @@
-"All the different ways you can manipulate pixels to create dweets."
+"All the different ways you can manipulate pixels to create dweets." -- magna
 
 This page lists some different strategies for creating images.  It was compiled from the #dweet-rendering-techniques channel in Discord.
 
 
 ## General
 
-Use 2D context primitives like fillRect, arc etc.
+Use 2D context primitives like `fillRect`, `arc` etc.
 
-Using ImageData to directly read/write pixels (createImageData, getImageData, putImageData)
+Using ImageData to directly read/write pixels (`createImageData`, `getImageData`, `putImageData`).
 
-Using text/emoji instead of paths
+Using text/emoji with `fillText`.
 
 Shader-like techniques where you loop through pixels (or chunkier blocks) to determine what colour they are going to be.
 
