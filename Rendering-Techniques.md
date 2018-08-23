@@ -1,4 +1,4 @@
-"All the different ways you can manipulate pixels to create dweets." -- magna
+_"All the different ways you can manipulate pixels to create dweets."_ -- magna
 
 This page lists some different strategies for creating images.  It was compiled from the #dweet-rendering-techniques channel in Discord.
 
