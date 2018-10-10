@@ -136,7 +136,14 @@ You can access most Unicode chars directly from a string: `"abc"[k]`
 
 But that doesn't work so well with emojis, because emojis are two characters each, so you only get half the code!
 
-However, you can copy emojis into an array, and extract from that: `[...'🐸🌷☁️️'][k]`
+However, an iterators loops a string different. So you can use an iterator to copy emojis into an array, without losing them:
+```js
+[...'🐸🌷☁️️'].map(e=>console.log(e))
+```
+or
+```js
+for(e of '🐸🌷☁️️')console.log(e)
+```
 
 This only saves space if you are using 3 or more emojis.
 
