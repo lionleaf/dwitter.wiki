@@ -10,4 +10,6 @@ Once you have drawn something, you can start thinking about how to make the code
 
 - [Xen's Basic Dwitter Guide](https://www.reddit.com/r/dwitter/comments/7mgcd1/basic_dwitter_guide/) on Reddit can walk you through creating your first dweet
 
-- [More golfing tips on this wiki](../)
+- [yonatan's chalice walkthrough](http://zozuar.org/txt/chalice/) will show you how an impressive dweet was created step-by-step
+
+- [More golfing tips on this wiki](../) to help you compress your code to fit
