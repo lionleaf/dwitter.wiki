@@ -51,6 +51,14 @@ x.font="9em'"
 Note that on Mac OS X, 256em seems to be the maximum.  After that, text and emoji just disappear!
 
 
+## Using Path2d instead of multiple primitives
+
+If you’re using `beginPath` it can be shorter to use `Path2D` instead (credit veubeke):
+```js
+x.beginPath(),x.arc(...),x.fill()
+x.fill(P=new Path2D,P.arc(...))
+```
+
 ## Canvas effects
 
 ```js
