@@ -72,8 +72,6 @@ f=(a,b)=>thing1(a,b)|thing2(b,a)     // These both evaluate thing2()
 f=(a,b)=>thing1(a,b)&thing2(b,a)     // regardless of the result of thing1()
 ```
 
-The reason for the difference is that the body of an `if` is a statement, but the body of a lambda function is an expression.
-
 
 ## Dictionaries (hashtables)
 
