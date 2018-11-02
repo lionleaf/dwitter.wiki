@@ -21,20 +21,20 @@ for(i=10;i--;)thing1(),thing2()   // before
 for(i=10;i--;thing2())thing1()
 ```
 
-Do you need to loop from 0 to 2 or less?  You can use `for ... in`
+Do you need to loop from 0 to 3 or less?  You can use `for ... in`
 
 ```js
-for(i=0;i<3;i++)...
+for(i=0;i<4;i++)console.log(i)
 // becomes
-for(i in 'omg')...
-// but looping backwards is still shorter (if you can)
-for(i=3;i--;)...
+for(i in'omg!')console.log(i)
+// but looping backwards (if you can) is still shorter
+for(i=4;i--;)console.log(i)
 ```
 
 If you want to loop the values of a string:
 
 ```js
-for(p of '🦡🍄🐍')console.log(p)
+for(p of'🦡🍄🐍')console.log(p)
 ```
 
 Instead of two nested loops, you can often use one loop, and get the original numbers using floored division and modulus:
@@ -105,7 +105,10 @@ Alternatively, or additionally, try using the `with` operator.
 with(x)F(),F(),F(),F()
 ```
 
-#### _Experiment_
+
+#### Shortening long function names
+
+This is an experiment with mediocre results.  It's probably more suitable for js1k.
 
 Some of the Javascript API functions have really long names.  If you are using more than ~5 of these, then these functions might help.  They let us search for properties using a regexp.
 
@@ -120,8 +123,32 @@ f=(o,r)=>p(o,r).bind(o)
 
 If I am using the same `o` repeatedly, then I might remove the `o` argument from those functions, and instead set it as a global before calling `p` or `P`.
 
-So now, instead of `XMLHttpRequest` ......................... ?
+So now, instead of `XMLHttpRequest`, we can use `p(this,/XM/)`.
 
+Some better alternatives:
+
+If you want to call a long-named function twice:
+```js
+x[f='fillRect'](... first call ...)
+x[f](... second call ...)
+```
+Example: [d/7330](https://www.dwitter.net/d/7330)
+
+Another trick, for really long property names, is to generate minimised names:
+```js
+for(p in x)this[p[0]+p[6]]=p
+```
+This code adds two-letter string shortcuts to the global `this`, for all the functions in `x`:
+```js
+this['fc']='fillRect'          // creates new global window.fc
+this['gC']='globalComposite'   // created new global window.gC
+```
+That allows us to reference the real `fillRect` and `globalComposite` properties like this:
+```
+x[fc](...)
+x[gC]='lighter'
+```
+and all the other properties of `x` too!  Example: [d/9134](https://www.dwitter.net/d/9134)
 
 ## Logic
 
@@ -143,10 +170,9 @@ However, an iterators loops a string different. So you can use an iterator to co
 ```
 or
 ```js
-for(e of '🐸🌷☁️️')console.log(e)
+for(e of'🐸🌷☁️️')console.log(e)
 ```
 
-This only saves space if you are using 3 or more emojis.
 
 # Extreme Javascript Tricks
 
