@@ -56,13 +56,16 @@ for(k=4096;i--;)draw(k>>5,k&31)
 
 ## Statement separators
 
-Usually in Javascript we use `;` to separate statements.  But when golfing, we can save space by using `,` or `|`
+Usually in Javascript we use `;` to separate statements.  But when golfing, we can save space by using `,` or `|` to combine multiple expressions into one expression.
 
 ```js
 if(x){thing1();thing2()}
 if(x)thing1(),thing2()
 
-// But commas won't work in arrow functions, so use | or & there
+// Unfortunately commas won't help inside arrow functions
+f=(a,b)=>thing1(a,b),thing2(b,a)     // will run thing2 _outside_ the function!
+
+// But no problem.  In an arrow function, we can use | or & instead of ,
 
 f=(a,b)=>{thing1(a,b);thing2(b,a)}
 f=(a,b)=>thing1(a,b)|thing2(b,a)     // These both evaluate thing2()
