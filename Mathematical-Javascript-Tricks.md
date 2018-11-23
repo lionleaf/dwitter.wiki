@@ -28,8 +28,8 @@ Comparing two numbers requires `==`. Or does it?
 Whilst 0 is falsey in Javascript, 1, 2, -1 and -2 are all truthy.
 
 ```js
-i==25&&drawSilver()
-i-25||drawSilver()
+i==25&&drawSilver()   // BEFORE
+i-25||drawSilver()    // AFTER
 ```
 
 ## Mathematics
