@@ -37,9 +37,17 @@ i-25||drawSilver()    // AFTER
 Square followed by square-root is the same as `Math.abs()`
 
 ```js
-x=Math.abs(p)   // BEFORE
-x=(p**2)**.5    // AFTER
-x=((p**2)**.5)  // DISASTER
+x=Math.abs(p)      // BEFORE
+x=(p*p)**.5        // AFTER
+x=((p*p)**.5)      // NO SAVING
 ```
 
-As you can see above, this is not always a saving.  If you need to use that expression inline, and find you must place brackets around the expression, then `Math.abs(...)` will be shorter!
+As you can see above, this is not always a saving.  If you need to use the `x` expression inline, you may need to place brackets around it, in which case the original `Math.abs(...)` would have worked equally well.
+
+A place where squaring can make a great saving is when we want to compare the magnitude of a number, with no regard for its sign (negative/positive).  We can simply square the compared value too.
+
+```js
+// We want to check if d is between -8 and +8 (exclusive)
+h=Math.abs(d)<8
+h=d*d<64
+```
