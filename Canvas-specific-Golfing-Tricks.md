@@ -17,6 +17,12 @@ You can get hsl using a template string, and you can omit the final ')' because 
 x.fillStyle=`hsl(${X},80%,${i}%`
 ```
 
+There is a further trick which omits one of the commas (and replaces the other with a space), but _this breaks in Safari_:
+
+```js
+x.fillStyle=`hsl(${X} 80%${i}%` // breaks in Safari (always black)
+```
+
 
 ## Text instead of rects?
 
