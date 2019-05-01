@@ -37,11 +37,13 @@ If you want to loop the values of a string:
 for(p of'🦡🍄🐍')console.log(p)
 ```
 
+### Looping over a grid
+
 Instead of two nested loops, you can often use one loop, and get the original numbers using floored division and modulus:
 
 ```js
 // Before
-for(i=128;i--;)for(j=32;j--)draw(i,j)
+for(i=128;i--;)for(j=32;j--;)draw(i,j)
 // After
 for(k=4096;i--;)draw(k/32|0,k%32)
 ```
