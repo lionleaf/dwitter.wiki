@@ -89,3 +89,8 @@ Returning the function, for function chaining (by AnnanFay):
 x=v=>(function_body,x)
 x({a:1,b:2})({a:1,b:2})({a:1,b:2})
 ```
+
+Or, if the function returns `undefined`:
+```js
+x=v=>function_body||x
+```
