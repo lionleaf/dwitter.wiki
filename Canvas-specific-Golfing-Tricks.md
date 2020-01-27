@@ -33,6 +33,16 @@ x.fillRect(x,y,w,h);
 x.fillText('O',x,y);
 ```
 
+## Using arcs to draw polygons?
+
+Pro tip from pavel:
+
+```js
+x.lineTo(X+r*C(a),Y+r*S(a))
+// is the same as
+x.arc(X,Y,r,a,a)
+```
+
 ## Other
 
 `x.fill('evenodd')` is significantly shorter than `x.globalCompositeOperation='xor';x.fill()`
