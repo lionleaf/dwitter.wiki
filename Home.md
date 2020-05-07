@@ -16,6 +16,8 @@ Reducing the size of your code.
 
 [[Dwitter-specific Golfing Tricks]]
 
+[[Generating Random Numbers]]
+
 ## Making cool stuff
 
 [[Rendering Techniques]]
