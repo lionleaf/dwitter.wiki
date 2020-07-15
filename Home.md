@@ -1,12 +1,12 @@
 Welcome to the dwitter wiki!  This is a place to gather structured information about code golfing and fun programming on the dwitter platform.
 
-[[Contributing Guidelines]] (how should we structure this wiki to keep it tidy?)
+## Introduction
 
 [[Getting Started with Dwitter]]
 
 ## Golfing
 
-Reducing the size of your code.
+Reducing the size of your code
 
 [[General Javascript Golfing Tricks]]
 
