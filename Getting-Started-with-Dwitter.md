@@ -12,4 +12,4 @@ Once you have drawn something, you can start thinking about how to make the code
 
 - [yonatan's chalice walkthrough](http://zozuar.org/txt/chalice/) will show you how an impressive dweet was created step-by-step
 
-- [More golfing tips on this wiki](../) to help you compress your code to fit
+- [More golfing tips on this wiki](https://github.com/lionleaf/dwitter/wiki) to help you compress your code to fit
