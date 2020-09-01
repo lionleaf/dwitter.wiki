@@ -51,3 +51,22 @@ A place where squaring can make a great saving is when we want to compare the ma
 h=Math.abs(d)<8
 h=d*d<64
 ```
+
+## Numerical conditionals
+
+Sometimes you need to do something special only once in a long loop - for example
+
+```
+X==N&&fillRect(X,Y,K,K)
+```
+
+You can use the XOR operator to shorten this - think of XOR as "bitwise difference detector" 
+
+```
+X^N||fillRect(X,Y,K,K)
+```
+
+X^N is 0 only when X is equal to N
+
+
+
