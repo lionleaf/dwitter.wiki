@@ -23,6 +23,34 @@ There is a further trick which omits one of the commas (and replaces the other w
 x.fillStyle=`hsl(${X} 80%${i}%` // breaks in Safari (always black)
 ```
 
+If you need specific RGB or RGBA colors, the longer way using CSS hex format is:
+ 
+```js
+x.fillStyle='#RRGGBB' 
+// or
+x.fillStyle='#RRGGBBAA'
+```
+
+For fixed RGB colors without transparency, you can save a couple of bytes by finding a color with a short name that matches what you need - the following standard HTML/CSS color names are less than 7 characters long and will save 1 to 4 bytes compared to their RGB representation
+
+```js
+red, tan, aqua, blue, cyan, gold, gray, lime, navy, peru, pink, plum, snow, teal, azure, beige, black, brown, 
+coral, green, ivory, khaki, linen, olive, wheat, white, bisque, indigo, maroon, orange, orchid, purple, salmon, sienna, silver, tomato, violet, yellow
+```
+
+In most cases this will also be shorter than the dwitter specific R(R,G,B) function (8 chars) because single digit RGB values are just black
+
+
+The other option is is to use this format:
+
+```js
+x.fillStyle='#RGB' 
+// or
+x.fillStyle='#RGBA'
+```
+
+You are restricted to a 4-bit value (one hex digit) for each of the R, G, B and A channels, but that is 4096 hues, and 16 levels of transparency - which is adequate in most cases
+
 
 ## Text instead of rects?
 
