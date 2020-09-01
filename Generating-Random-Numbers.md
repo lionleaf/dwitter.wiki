@@ -75,3 +75,24 @@ But note that XOR will become predictable around powers of two.
 ```
 
 Example: You can try replacing the `|` with `^` in [this dweet](https://www.dwitter.net/d/8516) for some extra chaos.
+
+
+## Seeded Lehmer random number generator
+
+This is a simple way to generate a reasonably random sequence
+
+```js
+N = seed
+N = N*B%A
+```
+
+A and B should be coprime.
+The best results are with A=65537 or 5337 and B=257
+Other values work too, but only a few produce reasonably long periodicity (which seems to depend on A)
+
+The useful thing about this technique is that it is a seeded PRNG, so you can get a deterministic, repeatable sequence. This is useful to draw things that look random, but only change slightly from frame to frame.
+
+For example if you generate a 100 random numbers, but save the Nth one as the seed for the next frame, you get a progressive change every frame. With a low N this gives smooth transitions from frame to frame.
+
+
+
