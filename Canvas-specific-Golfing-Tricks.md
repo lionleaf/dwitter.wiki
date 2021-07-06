@@ -54,12 +54,17 @@ You are restricted to a 4-bit value (one hex digit) for each of the R, G, B and 
 
 ## Text instead of rects?
 
-It is shorter to draw text than to fill a rectangle (if your `w` and `h` are more than 1 char each).  So instead of little dots, you could consider little unicodes.
+It is shorter to draw text than to fill a rectangle if your `w` and `h` can be fixed small constants.  So instead of little dots, you could consider little unicodes.
 
 ```js
-x.fillRect(x,y,w,h);
-x.fillText('O',x,y);
+x.fillRect(x,y,w,h)
+x.fillText(n,x,y)
 ```
+Since JS implicitly casts `n` to a string it saves two bytes
+
+`n` can be a single numerical digit or a variable. The default font is quite tiny, so it can substitute for a filled rectangle in most cases.
+Using a variable that contains a longer number lets you create a longer "rectangle" from the text.  
+
 
 ## Using arcs to draw polygons?
 
